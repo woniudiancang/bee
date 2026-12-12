@@ -18,7 +18,7 @@
   "homepage": "https://github.com/woniudiancang/bee#readme",
   "dependencies": {
     "@vant/weapp": "^1.11.7",
-    "apifm-wxapi": "^26.11.20",
+    "apifm-wxapi": "^26.12.12",
     "wxbarcode": "^1.0.2"
   },
   "devDependencies": {
